@@ -2,7 +2,7 @@
   "components": [
     {
       "bom-ref": "requirements-L7",
-      "description": "requirements line 7: annotated-doc==0.0.6",
+      "description": "requirements line 7: annotated-doc==0.0.7",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -11,9 +11,9 @@
         }
       ],
       "name": "annotated-doc",
-      "purl": "pkg:pypi/annotated-doc@0.0.6",
+      "purl": "pkg:pypi/annotated-doc@0.0.7",
       "type": "library",
-      "version": "0.0.6"
+      "version": "0.0.7"
     },
     {
       "bom-ref": "requirements-L9",
@@ -242,7 +242,7 @@
     },
     {
       "bom-ref": "requirements-L55",
-      "description": "requirements line 55: pyyaml==6.0.3",
+      "description": "requirements line 55: pyyaml==6.0.4",
       "externalReferences": [
         {
           "comment": "implicit dist url",
@@ -251,9 +251,9 @@
         }
       ],
       "name": "pyyaml",
-      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "purl": "pkg:pypi/pyyaml@6.0.4",
       "type": "library",
-      "version": "6.0.3"
+      "version": "6.0.4"
     },
     {
       "bom-ref": "requirements-L57",
