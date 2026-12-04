@@ -56,7 +56,7 @@ defusedxml==0.7.1
     # via py-serializable
 distlib==0.4.4
     # via virtualenv
-fastapi==0.163.2
+fastapi==0.165.0
     # via secure-ai-research (pyproject.toml)
 filelock==4.2.12
     # via
