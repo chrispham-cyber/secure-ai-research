@@ -38,6 +38,10 @@ ollama-data/
 # Superpowers SDD scratch (ledger, briefs, review packages)
 .superpowers/
 
+# Playwright MCP browser artifacts (auto-named snapshots, screenshots, console logs).
+# Browsed pages can carry sensitive content, so keep them out of git.
+.playwright-mcp/
+
 # OS / editor
 .DS_Store
 *.swp
